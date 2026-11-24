@@ -81,11 +81,12 @@ table, th, td, .notes {
 }
 
 a {
+    color: white;
     text-decoration: none;
 }
 
 a:hover {
-    color: white;
+    color: darkred;
 }
 
 .class {
