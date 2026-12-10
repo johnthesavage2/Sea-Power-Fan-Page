@@ -14,7 +14,7 @@
             <h2>What type of missions would you like?</h2>
             <p>Fill out this form and submit it and I will make a scenario
                 incorporating these suggestions using the in-game mission editor!</p>
-            <form action="index.html" id="mission-survey" method="post">
+            <form action="./index.html" id="mission-survey" method="post">
                 <section class="question">
                     <label for="time">What era the game covers (late 1950's- mid 1980's) 
                         interests you the most?</label>
@@ -141,6 +141,13 @@
                     <br>
                     <textarea id="comments" name="comments" rows="10" cols="30" 
                     placeholder="Add anything"></textarea>
+                </section>
+                <section class="question">
+                    <label for="connect">Any kind of identifying info you'd like to
+                        send in order to make it easier to share the completed mission
+                        with you?</label>
+                    <textarea id="connect" name="connect" rows="5" cols="15" 
+                    placeholder="Steam name?"></textarea>
                 </section>
                 <section>
                     <input type="submit" name="Submit" id="submission">
