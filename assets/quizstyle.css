@@ -1,0 +1,118 @@
+html {
+    font-size: 20px;
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    background-image: url("./images/hearts\ background.jpg");
+}
+
+header {
+    text-align: center;
+}
+
+main {
+    z-index: 2;
+    background-color: pink;
+    height: 100%;
+    margin: 10% 5%;
+    border: 0.25rem solid lightblue;
+    border-radius: 15px;
+    padding: 0.75rem;
+}
+
+#quiz-container {
+    font-size: 1.125rem;
+}
+
+#quiz-container, #quiz, #result, #winning-ship {
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.question, form {
+    display: flex;
+    flex-direction: column;
+}
+
+.question {
+    margin: 0.25rem auto;
+    padding: 0.5rem;
+    text-align: start;
+}
+
+.tangerine-regular {
+  font-family: "Tangerine", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tangerine-bold {
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+
+h1 {
+    font-family: 'Tangerine', cursive;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+ header h2 {
+    font-family: 'Tangerine', cursive;
+    font-size: 2.25rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+input {
+    margin: 0 0.5rem;
+}
+
+form label {
+    padding: 0.125rem;
+    font-size: 1.125rem;
+}
+
+strong {
+    color: red;
+}
+
+#start-btn, #submit-btn, #reveal-btn, #restart-btn, #result-restart-btn {
+    padding: 0.5rem 3rem;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    filter: drop-shadow(0.25rem 0.25rem lightblue);
+}
+
+#start-btn:hover, #submit-btn:hover, #reveal-btn:hover, #restart-btn:hover, #result-restart-btn:hover {
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+
+#start-btn:active, #submit-btn:active, #reveal-btn:active, #restart-btn:active, #result-restart-btn:active {
+    filter: none;
+    margin-top: 0.25rem;
+}
+
+#start-btn, #submit-btn {
+    font-size: 1.25rem;
+    margin: 0 25%;
+}
+
+#reveal-btn, #restart-btn, #result-restart-btn {
+    font-size: 1.125rem;
+    margin: 0 0.5rem;
+}
+
+#result-name {
+    font-style: italic;
+}
+
+.hidden {
+    display: none;
+}
