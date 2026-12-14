@@ -323,7 +323,7 @@ const questions = [
             {text: '#RiseAndGrind', scores: [{shipId: ships.alfa.id, amount: 1}, {shipId: ships.luda.id, amount: 1}, {shipId: ships.osa.id, amount: 1}, {shipId: ships.alvand.id, amount: 1}]},
             {text: 'A real go-getter', scores: [{shipId: ships.forrestal.id, amount: 1}, {shipId: ships.la.id, amount: 1}, {shipId: ships.kara.id, amount: 1}, {shipId: ships.kashin.id, amount: 1}, {shipId: ships.adams.id, amount: 1}, {shipId: ships.iowa.id, amount: 1}, {shipId: ships.aliya.id, amount: 1}]},
             {text: 'Life is all about balance', scores: [{shipId: ships.nimitz.id, amount: 1}, {shipId: ships.kiev.id, amount: 1}, {shipId: ships.kirov.id, amount: 1}, {shipId: ships.slava.id, amount: 1}, {shipId: ships.sovremenny.id, amount: 1}, {shipId: ships.ticonderoga.id, amount: 1}, {shipId: ships.haruna.id, amount: 1}, {shipId: ships.tachikaze.id, amount: 1}, {shipId: ships.spruance.id, amount: 1}]},
-            {text: 'Takes a scenic detour now and again', scores: [{shipId: ships.moskva.id, amount: 1}, {shipId: ships.knox.id, amount: 1}, {shipId: ships.han.id, amount: 1}, {shipId: ships.invincible.id, amount: 1}, {shipId: ships.churchill.id, amount: 1}, {shipId: ships.longbeach.id, amount: 1}, {shipId: ships.sheffield.id, amount: 1}]},
+            {text: 'Takes a scenic detour more often than not', scores: [{shipId: ships.moskva.id, amount: 1}, {shipId: ships.knox.id, amount: 1}, {shipId: ships.han.id, amount: 1}, {shipId: ships.invincible.id, amount: 1}, {shipId: ships.churchill.id, amount: 1}, {shipId: ships.longbeach.id, amount: 1}, {shipId: ships.sheffield.id, amount: 1}]},
             {text: '"Goals? What are those?"', scores: [{shipId: ships.yushio.id, amount: 1}, {shipId: ships.kilo.id, amount: 1}]}
         ]
     }

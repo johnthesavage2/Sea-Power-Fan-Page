@@ -59,6 +59,11 @@ form {
     border: 2px solid white;
 }
 
+#connect {
+    display: flex;
+    flex-direction: column;
+}
+
 @media only screen and (max-width: 720px) {
     body {
         font-size: 1.25rem;
