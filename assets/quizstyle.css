@@ -26,6 +26,11 @@ main {
     font-size: 1.125rem;
 }
 
+#thanks {
+    font-size: 0.75rem;
+    padding-top: 4rem;
+}
+
 #quiz-container, #quiz, #result, #winning-ship {
     font-family: Georgia, 'Times New Roman', Times, serif
 }
@@ -83,6 +88,7 @@ strong {
 
 #start-btn, #submit-btn, #reveal-btn, #restart-btn, #result-restart-btn {
     padding: 0.5rem 3rem;
+    background-color: lightcyan;
     border: 1px solid black;
     border-radius: 0.5rem;
     filter: drop-shadow(0.25rem 0.25rem lightblue);
